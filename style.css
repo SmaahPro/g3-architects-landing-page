@@ -129,17 +129,57 @@
 
 
 .fourth {
-    padding: 60px 160px;
+    padding: 60px 180px;
     display: flex;
     flex-direction: row;
 
-    gap: 40px;
+    gap: 70px;
 }
+
+.fourthdiv1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fourthdiv1 h1 {
+    font-size: 40px;
+    line-height: .7;
+}
+
+.fourthdiv1 p {
+    font-size: 14px;
+    color: rgb(95, 96, 96);
+    
+    margin-bottom: 14px;
+}
+
+.card {
+    height: 114px;
+    width: 500px;
+
+    padding: 15px;
+    background-color: rgb(245, 243, 240);
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.card p {
+    font-size: 14px;
+    color: rgb(171, 94, 94);
+}
+
 
 .fourthdiv2 img {
     height: auto;
     width: 500px;
 }
+
 
 
 
